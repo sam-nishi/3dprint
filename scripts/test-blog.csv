@@ -1,0 +1,20 @@
+status,slug,title,date,tags,cover,excerpt,body
+published,pla-vs-petg-vs-pc-choosing-filament,PLA vs PETG vs PC: Choosing the Right Filament for Your Project,2026-11-24,"Materials; Guides",assets/img/blog-filaments.jpg,"The filament you pick decides how your part survives the real world.","Every 3D printing project starts with the same question: which material?
+
+## PLA — the prototyping workhorse
+
+PLA is stiff, cheap and prints beautifully.
+
+- **Fit-check prototypes**
+- **Custom figurines**
+
+| Property | PLA | PETG |
+|---|---|---|
+| Ease | Easiest | Easy |
+"
+draft,not-out-yet,This should not appear,2026-11-20,Test,,Should be skipped entirely.,
+published,designing-3d-printed-arduino-enclosures,Designing 3D Printed Enclosures for Arduino and Electronics Projects,2026-11-18,"Enclosures; Electronics",assets/img/service-enclosures.jpg,"A board is not a product until it lives in an enclosure that fits.","An Arduino on your desk is a prototype.
+
+## Start from the board, not the box
+
+Measure the PCB first, then design the case around it."
